@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "randomvisuals",
+  "version": "3.2.0",
+  "name": "RandomVisuals",
+  "description": "Visual HUD and effects",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "me.randomvisuals.RandomVisuals"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "randomvisuals.mixins.json"
+  ],
+  "recommends": {
+    "sodium": "*",
+    "lithium": "*",
+    "iris": "*"
+  }
+}

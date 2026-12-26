@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "me.randomvisuals.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "FireOverlayMixin",
+    "HeldItemMixin",
+    "GameRendererMixin",
+    "OverlayTextureAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

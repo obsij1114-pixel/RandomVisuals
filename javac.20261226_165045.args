@@ -1,0 +1,16 @@
+-XDshould-stop.at=PARSE
+-Xmaxerrs
+2000
+-d
+/tmp/rv/parse
+src/main/java/me/randomvisuals/mixin/FireOverlayMixin.java
+src/main/java/me/randomvisuals/mixin/HeldItemMixin.java
+src/main/java/me/randomvisuals/Tweaks.java
+src/main/java/me/randomvisuals/Module.java
+src/main/java/me/randomvisuals/Theme.java
+src/main/java/me/randomvisuals/Hud.java
+src/main/java/me/randomvisuals/WorldFx.java
+src/main/java/me/randomvisuals/RandomVisuals.java
+src/main/java/me/randomvisuals/Config.java
+src/main/java/me/randomvisuals/ClickGui.java
+src/main/java/me/randomvisuals/Combat.java
